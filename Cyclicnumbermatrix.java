@@ -1,9 +1,9 @@
-import java.util.Scanner;
+
 public class Cyclicnumbermatrix {
     public static void main(String[] args) {
-        Scanner s = new Scanner(System .in);
-        System.out.println("n");
-        short n = s.nextShort();
+    
+        
+        short n = 4;
         
         for (short i = 1 ;i<=n;i++){
            short m = 1;
