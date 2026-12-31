@@ -4,39 +4,22 @@ public class Snakematrix {
         Scanner s = new Scanner(System.in);
         System.out.println("n");
         short n = s.nextShort();
-        int m = 4;
-
-        
-
+        int m = 1;
         for (short i = 1;i<=n;i++){
-            
-            for(short j = 1 ; j<=n;j++){
-                
-                if(i%2==1 && i==1){
-                    
-                    System.out.print(j+" ");
-                }else if (i%2==1 && i>1 && i!=1){
-                    
-                    System.out.print(m+" ");
-
-
-
-                    
-                    // conditions 
-                    
+            int arr[]=new int[n];
+            for (int j = 1;j<=n;j++){
+                arr[j-1] = m++;
+            }
+            if (i%2!=0){
+                for (int j =1;j<=n;j++){
+                    System.out.print(arr[j-1]+" ");
                 }
-                else if(i%2==0 && i==2){
-                    
-                    System.out.print(" "); 
-                }
-                
-                else if(i%2==0 && i>2 && i!=2){
-                   
-                    System.out.print(" ");
-                    
-
+            }else{
+                for(int j = n;j>=1;j--){
+                    System.out.print(arr[j-1]+" ");
                 }
             }
+           
             System.out.println();
         }
         
